@@ -55,4 +55,7 @@ import ...
 * map[\<key1\>] == \<value2\>
 * map[\<key n\>] == \<value n\>
 
+## Ranges
+* \<from\>..\<through\>
+
 
