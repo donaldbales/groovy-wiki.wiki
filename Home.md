@@ -58,4 +58,8 @@ import ...
 ## Ranges
 * \<from\>..\<through\>
 
+## Closure
+* { ... }
+* { \,\<parameter1\>, \<parameter2\>, ... -> // code starts after the rocket }
+
 
