@@ -64,48 +64,91 @@ import ...
 
 ## The Truth
 `groovy:000> if (anUndefinedVariable) { "true" } else { "false" }`
+
 `ERROR groovy.lang.MissingPropertyException:`
 `No such property: anUndefinedVariable for class: groovysh_evaluate`
+
         `at groovysh_evaluate.run (groovysh_evaluate:2)`
+
         `...`
+
 `groovy:000> if (null) { "true" } else { "false" }`
+
 `===> false`
+
 `groovy:000> aNullVariable = null`
+
 `===> null`
+
 `groovy:000> if (aNullVariable) { "true" } else { "false" }`
+
 `===> false`
+
 `groovy:000> if (true) { "true" } else { "false" }`
+
 `===> true`
+
 `groovy:000> if (false) { "true" } else { "false" }`
+
 `===> false`
+
 `groovy:000> anEmptyString = ""`
+
 `===> `
+
 `groovy:000> if (anEmptyString) { "true" } else { "false" }`
+
 `===> false`
+
 `groovy:000> aString ="x"`
+
 `===> x`
+
 `groovy:000> if (aString) { "true" } else { "false" }`
+
 `===> true`
+
 `groovy:000> anEmptyList = [ ]`
+
 `===> []`
+
 `groovy:000> if (anEmptyList) { "true" } else { "false" }`
+
 `===> false`
+
 `groovy:000> aList = ["x"]`
+
 `===> [x]`
+
 `groovy:000> if (aList) { "true" } else { "false" }`
+
 `===> true`
+
 `groovy:000> anEmptyMap = [ : ] `
+
 `===> {}`
+
 `groovy:000> if (anEmptyMap) { "true" } else { "false" }`
+
 `===> false`
+
 `groovy:000> aMap = ["x": "ex"]`
+
 `===> {x=ex}`
+
 `groovy:000> if (aMap) { "true" } else { "false" }`
+
 `===> true`
+
 `groovy:000> if (-1) { "true" } else { "false" }`
+
 `===> true`
+
 `groovy:000> if (0) { "true" } else { "false" }`
+
 `===> false`
+
 `groovy:000> if (1) { "true" } else { "false" }`
+
 `===> true`
 
