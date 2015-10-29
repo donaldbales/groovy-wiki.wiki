@@ -41,7 +41,7 @@ import ...
 * $ marks placeholder in double-quotes
 
 ## Regular Expressions
-* =~/<pattern/
+* =~/\<pattern\>/
 
 ## Lists (arrays)
 * list  = [ \<value0\>, \<value1\>, ... ]
