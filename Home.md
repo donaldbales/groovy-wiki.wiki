@@ -1,7 +1,8 @@
 # Groovy
 
 ## Shebang!
-#!/usr/bin/env groovy
+
+\#!/usr/bin/env groovy
 
 ## Imports
 Groovy, by default, imports:
