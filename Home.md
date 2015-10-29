@@ -60,6 +60,6 @@ import ...
 
 ## Closure
 * { ... }
-* { \,\<parameter1\>, \<parameter2\>, ... -> // code starts after the rocket }
+* { \<parameter1\>, \<parameter2\>, ... -> // code starts after the rocket }
 
 
