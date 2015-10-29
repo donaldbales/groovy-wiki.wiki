@@ -66,11 +66,12 @@ import ...
 `groovy:000> if (anUndefinedVariable) { "true" } else { "false" }`
 
 `ERROR groovy.lang.MissingPropertyException:`
+
 `No such property: anUndefinedVariable for class: groovysh_evaluate`
 
-        `at groovysh_evaluate.run (groovysh_evaluate:2)`
+        at groovysh_evaluate.run (groovysh_evaluate:2)
 
-        `...`
+        ...
 
 `groovy:000> if (null) { "true" } else { "false" }`
 
