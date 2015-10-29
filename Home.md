@@ -43,3 +43,16 @@ import ...
 ## Regular Expressions
 * =~/<pattern/
 
+## Lists (arrays)
+* list  = [ <value0>, <value1>, ... ]
+* list[0] == <value1>
+* list[1] == <value2>
+* list[n] == <value n>
+
+## Maps (hashes)
+* map  = [ <key0:>: <value0>, <key1>: <value1>, ... ]
+* map[<key0>] == <value1>
+* map[<key1>] == <value2>
+* map[<key n>] == <value n>
+
+
